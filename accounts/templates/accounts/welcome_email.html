@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome!</title>
+</head>
+<body>
+    <h2>Welcome {{ user.first_name|default:user.email }}!</h2>
+    <p>Your account has been created successfully.</p>
+    
+    <p>Click the button below to login:</p>
+    <a href="{{ login_link }}" style="background: #007bff; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px;">Login Now</a>
+    
+    <p>Or copy-paste this link: <br><code>{{ login_link }}</code></p>
+    
+    <p>Best regards,<br>The Team</p>
+</body>
+</html>
